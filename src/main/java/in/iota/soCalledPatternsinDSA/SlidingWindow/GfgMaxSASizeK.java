@@ -1,4 +1,6 @@
-package in.iota.soCalledPatternsinDSA.SldingWindow;
+package in.iota.soCalledPatternsinDSA.SlidingWindow;
+
+
 
 public class GfgMaxSASizeK {
     public int maxSubarraySum(int[] arr, int k) {
@@ -36,3 +38,4 @@ public class GfgMaxSASizeK {
 
     }
 }
+
